@@ -18,6 +18,5 @@ def calculate_bmi(height, weight):
 
 calculate_bmi(weight=69, height=1.50)
 # category( calculate_bmi)
-print (calculate_bmi())
 
 
